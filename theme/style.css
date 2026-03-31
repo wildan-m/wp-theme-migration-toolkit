@@ -1,0 +1,67 @@
+/*
+ * Theme Name:   Nonprofit Directory Child
+ * Theme URI:    https://github.com/wildan-m/wp-theme-migration-toolkit
+ * Description:  Lightweight Hello Elementor child theme for a nonprofit organization directory.
+ *               Defines global design tokens (typography, colors, spacing) and registers
+ *               a "Resources" Custom Post Type. Built for performance — no render-blocking
+ *               extras, just the overrides Elementor needs.
+ * Author:       Wildan M
+ * Author URI:   https://github.com/wildan-m
+ * Template:     hello-elementor
+ * Version:      1.0.0
+ * License:      GPL-2.0-or-later
+ * Text Domain:  nonprofit-directory
+ */
+
+/* ------------------------------------------------------------------ */
+/*  Base resets — keep it minimal; Elementor handles the heavy lifting */
+/* ------------------------------------------------------------------ */
+
+:root {
+    /* Brand palette */
+    --nd-primary:    #1B5E3B;
+    --nd-secondary:  #F5A623;
+    --nd-dark:       #1A1A2E;
+    --nd-light:      #F8F9FA;
+    --nd-body-text:  #333333;
+
+    /* Typography scale (rem) */
+    --nd-fs-base:  1rem;       /* 16px */
+    --nd-fs-sm:    0.875rem;   /* 14px */
+    --nd-fs-lg:    1.25rem;    /* 20px */
+    --nd-fs-xl:    1.5rem;     /* 24px */
+    --nd-fs-2xl:   2rem;       /* 32px */
+    --nd-fs-3xl:   2.5rem;     /* 40px */
+
+    /* Spacing */
+    --nd-space-xs:  0.5rem;
+    --nd-space-sm:  1rem;
+    --nd-space-md:  1.5rem;
+    --nd-space-lg:  2.5rem;
+    --nd-space-xl:  4rem;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: var(--nd-fs-base);
+    color: var(--nd-body-text);
+    line-height: 1.6;
+}
+
+/* Utility: constrain content width without an extra wrapper */
+.nd-container {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: var(--nd-space-sm);
+}
+
+/* Smooth scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Accessible focus styles */
+:focus-visible {
+    outline: 3px solid var(--nd-secondary);
+    outline-offset: 2px;
+}

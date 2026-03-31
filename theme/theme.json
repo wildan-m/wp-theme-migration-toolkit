@@ -1,0 +1,122 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "palette": [
+                {
+                    "slug": "primary",
+                    "color": "#1B5E3B",
+                    "name": "Primary Green"
+                },
+                {
+                    "slug": "secondary",
+                    "color": "#F5A623",
+                    "name": "Accent Gold"
+                },
+                {
+                    "slug": "dark",
+                    "color": "#1A1A2E",
+                    "name": "Dark Navy"
+                },
+                {
+                    "slug": "light",
+                    "color": "#F8F9FA",
+                    "name": "Light Gray"
+                },
+                {
+                    "slug": "body-text",
+                    "color": "#333333",
+                    "name": "Body Text"
+                }
+            ],
+            "custom": false,
+            "defaultPalette": false
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+                    "slug": "body",
+                    "name": "Body (Inter)"
+                },
+                {
+                    "fontFamily": "'Merriweather', Georgia, 'Times New Roman', serif",
+                    "slug": "heading",
+                    "name": "Heading (Merriweather)"
+                }
+            ],
+            "fontSizes": [
+                { "slug": "small",   "size": "0.875rem", "name": "Small" },
+                { "slug": "medium",  "size": "1rem",     "name": "Medium" },
+                { "slug": "large",   "size": "1.25rem",  "name": "Large" },
+                { "slug": "x-large", "size": "1.5rem",   "name": "X-Large" },
+                { "slug": "huge",    "size": "2.5rem",   "name": "Huge" }
+            ],
+            "lineHeight": true,
+            "customFontSize": true
+        },
+        "spacing": {
+            "units": ["px", "rem", "%", "vw"],
+            "padding": true,
+            "margin": true,
+            "spacingSizes": [
+                { "slug": "10", "size": "0.5rem",  "name": "XS" },
+                { "slug": "20", "size": "1rem",    "name": "S" },
+                { "slug": "30", "size": "1.5rem",  "name": "M" },
+                { "slug": "40", "size": "2.5rem",  "name": "L" },
+                { "slug": "50", "size": "4rem",    "name": "XL" }
+            ]
+        },
+        "layout": {
+            "contentSize": "800px",
+            "wideSize": "1200px"
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "#F8F9FA",
+            "text": "#333333"
+        },
+        "typography": {
+            "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+            "fontSize": "1rem",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "h1": {
+                "typography": {
+                    "fontFamily": "'Merriweather', Georgia, serif",
+                    "fontSize": "2.5rem",
+                    "fontWeight": "700",
+                    "lineHeight": "1.2"
+                },
+                "color": { "text": "#1A1A2E" }
+            },
+            "h2": {
+                "typography": {
+                    "fontFamily": "'Merriweather', Georgia, serif",
+                    "fontSize": "2rem",
+                    "fontWeight": "700",
+                    "lineHeight": "1.3"
+                },
+                "color": { "text": "#1A1A2E" }
+            },
+            "h3": {
+                "typography": {
+                    "fontFamily": "'Merriweather', Georgia, serif",
+                    "fontSize": "1.5rem",
+                    "fontWeight": "600",
+                    "lineHeight": "1.3"
+                },
+                "color": { "text": "#1A1A2E" }
+            },
+            "link": {
+                "color": { "text": "#1B5E3B" },
+                ":hover": {
+                    "color": { "text": "#F5A623" }
+                }
+            }
+        }
+    }
+}
